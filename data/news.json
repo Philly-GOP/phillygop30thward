@@ -2,6 +2,13 @@
   "about": "Announcements on news.html, newest first. Add one by copying a block: date YYYY-MM-DD, title, body, optional link and linkText. instagram: list of Instagram post URLs to feature.",
   "items": [
     {
+      "date": "2026-12-02",
+      "title": "Ward Leader Scott Cohen attends the School Property Tax Elimination Act Town Hall",
+      "body": "On December 1, 30th Ward Leader Scott Cohen attended the School Property Tax Elimination Act Town Hall at 2300 Arena, hosted by State Senator Dawn Keefer and State Representative Wendy Fink. The discussion focused on their companion bills, Senate Bill 962 and House Bill 1649, which would eliminate school property taxes across Pennsylvania. For Philadelphia homeowners watching their assessments climb, this is a conversation worth following. We will share updates as the legislation moves through Harrisburg.",
+      "link": "https://www.repwendyfink.com/pteth",
+      "linkText": "Learn more about the legislation"
+    },
+    {
       "date": "2026-11-11",
       "title": "Our newsletter and ward activities begin in the new year",
       "body": "We are taking the rest of the year to plan. Ward meetings, the monthly newsletter and our outreach start in January. Sign up now and you will be the first to hear.",
