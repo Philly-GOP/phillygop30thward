@@ -30,7 +30,7 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Libre+Franklin:wght@400;500;600;700;800&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap">
-<link rel="stylesheet" href="style.css?v=20261111c">
+<link rel="stylesheet" href="style.css?v=20261203a">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -141,8 +141,10 @@
       var t=document.createElement('p'); t.className='news-date'; t.textContent=MONTHS[dt.getMonth()]+' '+dt.getDate()+', '+dt.getFullYear();
       var h=document.createElement('h3'); h.textContent=n.title;
       var p=document.createElement('p'); p.className='serif'; p.textContent=n.body;
-      li.appendChild(t); li.appendChild(h); li.appendChild(p);
-      if(n.link){var a=document.createElement('a'); a.className='news-link'; a.href=n.link; a.textContent=n.linkText||'Read more'; li.appendChild(a);}
+      var c=li;
+      if(n.image){li.classList.add('has-img'); var im=document.createElement('img'); im.className='news-img'; im.src=n.image; im.alt=n.imageAlt||''; im.loading='lazy'; im.decoding='async'; li.appendChild(im); c=document.createElement('div'); c.className='news-body'; li.appendChild(c);}
+      c.appendChild(t); c.appendChild(h); c.appendChild(p);
+      if(n.link){var a=document.createElement('a'); a.className='news-link'; a.href=n.link; a.textContent=n.linkText||'Read more'; c.appendChild(a);}
       box.appendChild(li);
     });
     var ig=document.getElementById('ig-posts');
