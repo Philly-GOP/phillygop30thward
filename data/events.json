@@ -226,6 +226,17 @@
       "around": true
     },
     {
+      "date": "2026-12-17",
+      "start": "19:00",
+      "end": "22:00",
+      "title": "21st Ward GOP Christmas Party",
+      "host": "21st Ward GOP Committee",
+      "where": "Graham's Pub, 8919 Ridge Ave",
+      "details": "$25 ticket. Food and holiday cake included; cash bar. Make checks payable to 21st Ward GOP Committee.",
+      "kind": "ward",
+      "around": true
+    },
+    {
       "date": "2026-12-20",
       "start": "16:00",
       "end": "23:59",
