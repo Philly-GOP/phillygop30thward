@@ -226,6 +226,16 @@
       "around": true
     },
     {
+      "date": "2026-12-14",
+      "start": "19:00",
+      "end": "21:00",
+      "title": "5th & 8th Wards Holiday Mixer",
+      "host": "5th & 8th Ward Republicans",
+      "where": "Fergie's Pub, 1214 Sansom St",
+      "kind": "ward",
+      "around": true
+    },
+    {
       "date": "2026-12-16",
       "start": "18:30",
       "end": "21:00",
@@ -233,6 +243,16 @@
       "host": "United Republican Club",
       "where": "3156 Frankford Ave",
       "details": "Cash bar and great food.",
+      "kind": "club",
+      "around": true
+    },
+    {
+      "date": "2026-12-17",
+      "start": "18:30",
+      "end": "21:00",
+      "title": "Log Cabin Republicans Happy Hour",
+      "host": "Log Cabin Republicans",
+      "where": "City Winery, 990 Filbert St",
       "kind": "club",
       "around": true
     },
